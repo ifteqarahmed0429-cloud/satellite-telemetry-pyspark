@@ -1,0 +1,12 @@
+[
+  {"timestamp":"2025-11-21 12:00:00","satellite_id":"SAT-001","battery_temp":32.5,"altitude_km":550,"velocity_km_s":7.6,"cpu_temp":55.1,"solar_voltage":3.3,"error_flag":0},
+  {"timestamp":"2025-11-21 12:00:05","satellite_id":"SAT-001","battery_temp":33.0,"altitude_km":550,"velocity_km_s":7.62,"cpu_temp":55.3,"solar_voltage":3.3,"error_flag":0},
+  {"timestamp":"2025-11-21 12:00:10","satellite_id":"SAT-001","battery_temp":34.1,"altitude_km":551,"velocity_km_s":7.61,"cpu_temp":55.6,"solar_voltage":3.3,"error_flag":0},
+  {"timestamp":"2025-11-21 12:00:15","satellite_id":"SAT-001","battery_temp":36.5,"altitude_km":551,"velocity_km_s":7.6,"cpu_temp":59.0,"solar_voltage":3.3,"error_flag":1},
+  {"timestamp":"2025-11-21 12:00:20","satellite_id":"SAT-001","battery_temp":37.2,"altitude_km":552,"velocity_km_s":7.58,"cpu_temp":60.1,"solar_voltage":3.3,"error_flag":1},
+  {"timestamp":"2025-11-21 12:00:25","satellite_id":"SAT-002","battery_temp":29.5,"altitude_km":600,"velocity_km_s":7.8,"cpu_temp":49.2,"solar_voltage":3.5,"error_flag":0},
+  {"timestamp":"2025-11-21 12:00:30","satellite_id":"SAT-002","battery_temp":29.8,"altitude_km":600,"velocity_km_s":7.82,"cpu_temp":49.5,"solar_voltage":3.5,"error_flag":0},
+  {"timestamp":"2025-11-21 12:00:35","satellite_id":"SAT-002","battery_temp":30.1,"altitude_km":599,"velocity_km_s":7.79,"cpu_temp":50.1,"solar_voltage":3.5,"error_flag":0},
+  {"timestamp":"2025-11-21 12:00:40","satellite_id":"SAT-002","battery_temp":31.4,"altitude_km":598,"velocity_km_s":7.75,"cpu_temp":51.4,"solar_voltage":3.5,"error_flag":1},
+  {"timestamp":"2025-11-21 12:00:45","satellite_id":"SAT-002","battery_temp":32.0,"altitude_km":597,"velocity_km_s":7.73,"cpu_temp":52.0,"solar_voltage":3.5,"error_flag":1}
+]
